@@ -1,21 +1,25 @@
-const express = require('express')
+// const express = require('express')
 
-const app = express()
+// const app = express()
 
-const newapi = express()
-app.use(newapi)
+// const newapi = express()
+// app.use(newapi)
 
-app.get('/hello',(req, res)=>{
-    res.status(200).json({
-        message:"Hello Students"
-    })
-})
+// app.get('/hello',(req, res)=>{
+//     res.status(200).json({
+//         message:"Hello Students"
+//     })
+// })
 
-newapi.get('/hii', (req, res) =>{
-    res.status(200).json({
-        message:"This is an API testing"
-    })
-})
+// newapi.get('/hii', (req, res) =>{
+//     res.status(200).json({
+//         message:"This is an API testing"
+//     })
+// })
 
-module.exports = { app, newapi };
+// module.exports = { app, newapi };
 
+function add(a, b){
+    return a+b;
+}
+module.exports=add;
